@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Yesha Mehta 👋
 
-<!--
-**Yesha-Mehta/Yesha-Mehta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a finance and banking professional with **9+ years of experience** in accounting, financial reporting, reconciliations, and operations—now transitioning into **Data & Financial Analytics** roles in the US.
 
-Here are some ideas to get you started:
+Currently pursuing my **Master of Science in Business Analytics (MSBA)** at **Trine University** (Detroit Center), where I'm combining my domain expertise in finance with hands-on SQL, analytics, and programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🔧 Tools & Skills
+- **Data & Analytics:** SQL (SQLite), R, Excel (Pivot Tables, Financial Modeling), Python *(currently learning via Harvard's CS50P)*
+- **Finance & ERP Systems:** QuickBooks, Xero, Yardi, Finacle
+- **Domain Expertise:** Accounts Payable/Receivable (AP/AR), General Ledger (GL) Analysis, Month-End Close, Bank & Balance Sheet Reconciliations, Variance Analysis, Financial Reporting
+
+---
+
+#### 📌 Featured Project
+- **[AP Aging SQL Analysis](https://github.com/Yesha-Mehta/ap-aging-sql-analysis)**  
+  Analyzing vendor invoices and payment aging buckets using SQL to identify overdue balances and improve cash flow visibility.
+
+---
+
+#### 🎯 Open To
+Data Analyst • SQL Analyst • Financial Analyst • Operations / Reporting Analyst roles (Remote in the US or Hybrid/On-site near Canton, MI).
+
+#### 📫 Connect With Me
+- **LinkedIn:** [Add your LinkedIn link here]
