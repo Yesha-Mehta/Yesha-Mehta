@@ -1,6 +1,6 @@
 ### Hi, I'm Yesha Mehta 👋
 
-I'm a finance and banking professional with **9+ years of experience** in accounting, financial reporting, reconciliations, and operations—now transitioning into **Data & Financial Analytics** roles in the US.
+I'm a finance and banking professional with **9+ years of experience** in accounting, financial reporting, reconciliations, and operations—now building my skills in **Business Analytics** to solve real-world problems with data.
 
 Currently pursuing my **Master of Science in Business Analytics (MSBA)** at **Trine University** (Detroit Center), where I'm combining my domain expertise in finance with hands-on SQL, analytics, and programming skills.
 
