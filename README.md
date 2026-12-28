@@ -23,4 +23,4 @@ Currently pursuing my **Master of Science in Business Analytics (MSBA)** at **Tr
 Data Analyst • SQL Analyst • Financial Analyst • Operations / Reporting Analyst roles (Remote in the US or Hybrid/On-site near Canton, MI).
 
 #### 📫 Connect With Me
-- **LinkedIn:** [www.linkedin.com/in/yesha-mehta-44483b139]
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/yesha-mehta-44483b139)
